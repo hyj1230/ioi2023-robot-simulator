@@ -126,7 +126,7 @@ python -m unittest discover -s tests -v
 
 ## 与这次重构
 
-原项目是 `ioi2023.zip` 中的 `项目-0828c1`，约 850 行代码集中在 `main.py`、`ui.py`、`checker.py`、`tools.py` 四个文件里，主循环同时负责事件、界面状态和判题线程。本次重构保留原来的 700×500 布局、图标素材和操作方式，主要调整如下：
+原项目是 [[IOI2023] 机器人比赛 - pygame可视化工具](https://github.com/InverseSkyTeam/ins-creations-archive/tree/main/29968040/python-51394406)，约 850 行代码集中在 `main.py`、`ui.py`、`checker.py`、`tools.py` 四个文件里，主循环同时负责事件、界面状态和判题线程。本次重构保留原来的 700×500 布局、图标素材和操作方式，主要调整如下：
 
 - 把 `Command` / `Maze` / 判题逻辑独立成不依赖 pygame 的 `game/engine.py`，界面只通过 `Simulation` 读取每一步状态；详情动画和判题使用同一套模拟代码。
 - 把原来散落在 `main.py` 和 `ui.py` 里的全局状态收进 `App`、`TestCasesPanel`、`DetailPanel`、`CommandPanel` 和 `RuleEditor`，循环改成事件驱动的 60 FPS 主循环。
