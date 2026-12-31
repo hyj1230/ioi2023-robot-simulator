@@ -74,6 +74,24 @@ class InterfaceTests(unittest.TestCase):
             (1, 2),
         )
 
+    def test_editor_swatches_keep_inner_labels(self):
+        self.app.open_new_rule()
+        editor = self.app.editor
+        # Colour 0 is white; its black "0" label must be on the tile.
+        dark_pixels = 0
+        for y in range(6, 34):
+            for x in range(6, 34):
+                if sum(editor.swatches[0].get_at((x, y))[:3]) < 200:
+                    dark_pixels += 1
+        self.assertGreater(dark_pixels, 10)
+        # Boundary has a light "边界" label on its dark swatch.
+        light_pixels = 0
+        for y in range(6, 34):
+            for x in range(14, 26):
+                if sum(editor.swatches[-2].get_at((x, y))[:3]) > 600:
+                    light_pixels += 1
+        self.assertGreater(light_pixels, 10)
+
     def test_editor_state_tiles_and_z_do_not_overlap(self):
         self.app.open_new_rule()
         editor = self.app.editor
