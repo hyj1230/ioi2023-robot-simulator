@@ -1,0 +1,105 @@
+"""Window, colour, typography and layout constants."""
+
+from __future__ import annotations
+
+import pygame
+
+APP_TITLE = "[IOI2023] 机器人比赛"
+WINDOW_SIZE = (700, 500)
+TARGET_FPS = 60
+CAPTION_INTERVAL = 0.5
+
+# Colours from the original interface.
+WINDOW_BG = (239, 239, 239)
+WHITE = (255, 255, 255)
+HEADER_TOP = (35, 37, 38)
+HEADER_BOTTOM = (65, 67, 69)
+TEXT_DARK = (32, 33, 34)
+TEXT_MUTED = (64, 64, 64)
+TEXT_LIGHT_GREY = (230, 230, 230)
+BLUE = (52, 152, 219)
+BLUE_HOVER = (72, 168, 230)
+EDITOR_BLUE = (78, 110, 242)
+EDITOR_BLUE_HOVER = (98, 128, 248)
+COMMAND_HEADER = (187, 222, 251)
+CARD_BLUE = (20, 85, 143)
+CARD_BLUE_HOVER = (25, 97, 162)
+AC_GREEN = (82, 196, 26)
+WA_RED = (231, 76, 60)
+PC_AMBER = (240, 160, 32)
+WAITING_BLUE = (20, 85, 143)
+TOOLTIP = (51, 51, 51, 204)
+TOAST = (34, 38, 43, 240)
+SCROLLBAR = (196, 202, 209)
+SCROLLBAR_HOVER = (154, 163, 175)
+FOCUS = (255, 215, 0)
+DANGER = (214, 48, 49)
+
+FONT_SIZE_TITLE = 25
+FONT_SIZE_BUTTON = 14
+FONT_SIZE_TAB = 14
+FONT_SIZE_CARD_NUMBER = 13
+FONT_SIZE_CARD_STATUS = 20
+FONT_SIZE_COMMAND_HEADER = 16
+FONT_SIZE_COMMAND_ROW = 11
+FONT_SIZE_EDITOR_TITLE = 16
+FONT_SIZE_EDITOR_BODY = 14
+FONT_SIZE_EDITOR_SAVE = 22
+FONT_SIZE_TOOLTIP = 14
+FONT_SIZE_TOAST = 14
+
+# Layout (the original 700x500 window).
+HEADER_RECT = pygame.Rect(0, 0, 700, 50)
+TAB_BAR_RECT = pygame.Rect(10, 60, 450, 30)
+TAB_RECTS = (
+    pygame.Rect(26, 60, 102, 30),
+    pygame.Rect(128, 60, 92, 30),
+)
+CONTENT_RECT = pygame.Rect(10, 100, 450, 390)
+COMMAND_PANEL_RECT = pygame.Rect(470, 60, 220, 430)
+COMMAND_HEADER_RECT = pygame.Rect(470, 60, 220, 44)
+COMMAND_LIST_RECT = pygame.Rect(470, 104, 220, 386)
+SUBMIT_RECT = pygame.Rect(300, 11, 84, 30)
+ANSWER_RECT = pygame.Rect(600, 11, 84, 30)
+ADD_ICON_RECT = pygame.Rect(656, 70, 24, 24)
+
+CARD_SIZE = 95
+CARD_GAP = 10
+CARD_COLUMNS = 4
+CARD_TOP_PADDING = 20
+CARD_SCROLL_STEP = 30
+COMMAND_ROW_HEIGHT = 37
+COMMAND_SCROLL_STEP = 45
+SCROLLBAR_WIDTH = 5
+SCROLLBAR_HIT_WIDTH = 9
+
+DETAIL_BUTTON_RECTS = (
+    pygame.Rect(13, 105, 24, 24),
+    pygame.Rect(13, 135, 24, 24),
+    pygame.Rect(13, 165, 24, 24),
+)
+DETAIL_SIMULATION_INTERVAL = 0.035
+
+# Rule editor.
+EDITOR_RECT = pygame.Rect(25, 75, 650, 400)
+EDITOR_CLOSE_RECT = pygame.Rect(641, 85, 24, 24)
+EDITOR_SWATCH_SIZE = 40
+EDITOR_PALETTE_ORIGIN = (35, 295)
+EDITOR_STATE_RECTS = (
+    pygame.Rect(330, 115, 40, 40),
+    pygame.Rect(290, 155, 40, 40),
+    pygame.Rect(330, 155, 40, 40),
+    pygame.Rect(370, 155, 40, 40),
+    pygame.Rect(330, 195, 40, 40),
+)
+# The cross shows (north, west, centre, east, south), while rules store
+# (centre, west, south, east, north).
+EDITOR_DISPLAY_ORDER = (4, 1, 0, 3, 2)
+EDITOR_Z_RECT = pygame.Rect(45 + 153, 245, 40, 40)
+EDITOR_SAVE_RECT = pygame.Rect(150, 403, 150, 45)
+EDITOR_DELETE_RECT = pygame.Rect(400, 403, 150, 45)
+EDITOR_ACTION_BOX = (480, 196, 195, 26)
+EDITOR_ACTION_TOP = 200
+EDITOR_ACTION_STEP = 26
+
+TOAST_DURATION = 2.6
