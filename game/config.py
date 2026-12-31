@@ -86,16 +86,15 @@ EDITOR_CLOSE_RECT = pygame.Rect(641, 85, 24, 24)
 EDITOR_SWATCH_SIZE = 40
 EDITOR_PALETTE_ORIGIN = (35, 295)
 EDITOR_STATE_RECTS = (
-    pygame.Rect(330, 115, 40, 40),
-    pygame.Rect(290, 155, 40, 40),
-    pygame.Rect(330, 155, 40, 40),
-    pygame.Rect(370, 155, 40, 40),
-    pygame.Rect(330, 195, 40, 40),
+    pygame.Rect(330, 115, 40, 40),  # north
+    pygame.Rect(286, 159, 40, 40),  # west
+    pygame.Rect(330, 159, 40, 40),  # centre
+    pygame.Rect(374, 159, 40, 40),  # east
+    pygame.Rect(330, 203, 40, 40),  # south
 )
 # The cross shows (north, west, centre, east, south), while rules store
 # (centre, west, south, east, north).
 EDITOR_DISPLAY_ORDER = (4, 1, 0, 3, 2)
-EDITOR_Z_RECT = pygame.Rect(45 + 153, 245, 40, 40)
 EDITOR_SAVE_RECT = pygame.Rect(150, 403, 150, 45)
 EDITOR_DELETE_RECT = pygame.Rect(400, 403, 150, 45)
 EDITOR_ACTION_BOX = (480, 196, 195, 26)

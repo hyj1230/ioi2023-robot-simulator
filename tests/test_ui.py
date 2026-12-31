@@ -74,6 +74,14 @@ class InterfaceTests(unittest.TestCase):
             (1, 2),
         )
 
+    def test_editor_state_tiles_and_z_do_not_overlap(self):
+        self.app.open_new_rule()
+        editor = self.app.editor
+        rectangles = list(EDITOR_STATE_RECTS) + [editor.z_rect]
+        for index, first in enumerate(rectangles):
+            for second in rectangles[index + 1 :]:
+                self.assertFalse(first.colliderect(second), (first, second))
+
     def test_editor_can_use_negative_neighbour(self):
         self.app.open_new_rule()
         self.app.handle_event(mouse_down(EDITOR_STATE_RECTS[1].center))  # west
