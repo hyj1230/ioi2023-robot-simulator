@@ -145,4 +145,11 @@ python -m unittest discover -s tests -v
 
 - `assets/images/robot.png` 和图标素材来自原压缩包。
 - `assets/fonts/HarmonyOS_Regular.ttf` 由项目使用者提供，用于整个界面。
-- 原压缩包未附带授权文件；本次重构没有自行指定新的许可证。若要把项目公开发布，请先确认原项目、图片素材和字体的授权，再补充 `LICENSE`。
+
+## 许可证
+
+本项目源代码和文档采用 **MITNC-1.1（MIT + No Capture License）** 授权，完整条款见 [LICENSE](LICENSE)，协议原文见 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+该许可证以 MIT 为基础，但**不是 OSI 认可的开源许可证**，GitHub 会将其标记为 `Other`（source-available）。`NC` 指 **No Capture**，不是 Creative Commons 的非商业（NonCommercial）限制：除 LICENSE 第 2 条定义的被排除方外，商业使用、修改和再分发都是允许的。
+
+`assets/images/` 中的原版图片素材和 `assets/fonts/HarmonyOS_Regular.ttf` 字体等第三方素材，版权仍归各自原作者所有，不在本项目 MITNC-1.1 授权范围内。若你是权利人并希望下架相关内容，请联系我。
